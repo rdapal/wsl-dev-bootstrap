@@ -1,0 +1,11 @@
+{
+  "$schema": "https://aka.ms/winget-packages.schema.json",
+  "CreationDate": "2026-06-11",
+  "Apps": [
+    { "PackageId": "Git.Git" },
+    { "PackageId": "Microsoft.WindowsTerminal" },
+    { "PackageId": "Microsoft.VisualStudioCode" },
+    { "PackageId": "Docker.DockerDesktop" },
+    { "PackageId": "RomanNurik.CascadiaCodeNerdFont" }
+  ]
+}
